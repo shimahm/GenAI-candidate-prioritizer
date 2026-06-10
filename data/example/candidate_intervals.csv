@@ -1,0 +1,4 @@
+interval_id,chromosome,start,end,trait,source,phenotype_description
+CNV_A09_001,A09,17800000,18250000,erucic_acid,CNV,Low erucic acid and altered fatty acid profile
+GWAS_A08_001,A08,12000000,12600000,oil_content,GWAS,High oil content in yellow-seeded lines
+CNV_C03_001,C03,5500000,5900000,linoleic_acid,CNV,Higher linoleic acid accumulation

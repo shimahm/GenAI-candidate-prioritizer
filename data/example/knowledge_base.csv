@@ -1,0 +1,7 @@
+doc_id,title,text
+KB001,FAE1 and erucic acid,"FAE1 encodes a beta-ketoacyl-CoA synthase that catalyzes a key step in very-long-chain fatty acid elongation. Variation in FAE1 is strongly associated with changes in erucic acid content in Brassica oilseed crops."
+KB002,ACC2 fatty acid biosynthesis,"Acetyl-CoA carboxylase provides malonyl-CoA for fatty acid biosynthesis. ACC2-related variation may influence the availability of substrates required for fatty acid production."
+KB003,FAD2 and linoleic acid,"FAD2 encodes an oleate desaturase that converts oleic acid into linoleic acid. Changes in FAD2 dosage or expression can alter the balance between oleic and linoleic acid."
+KB004,LPCAT lipid remodeling,"LPCAT enzymes are involved in acyl editing between the acyl-CoA pool and phosphatidylcholine. This process can affect the final fatty acid composition of seed oil."
+KB005,Seed coat color and oil content,"Seed coat pigmentation genes can be associated with differences in seed composition. In Brassica, yellow seeds are often investigated for potential associations with higher oil content."
+KB006,RAG in biological interpretation,"Retrieval-augmented generation can support biological interpretation by retrieving relevant annotations and literature context before generating summaries. This helps ground AI outputs and reduce hallucination."

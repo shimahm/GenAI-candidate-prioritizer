@@ -1,0 +1,7 @@
+gene_id,gene_symbol,chromosome,start,end,arabidopsis_ortholog,function_annotation,pathway
+BnaA09gFAE1,FAE1,A09,17920000,17926000,AT4G34520,beta-ketoacyl-CoA synthase involved in very-long-chain fatty acid elongation,fatty acid elongation
+BnaA09gACC2,ACC2,A09,18100000,18112000,AT1G36160,acetyl-CoA carboxylase involved in fatty acid biosynthesis,fatty acid biosynthesis
+BnaA08gFAD2,FAD2,A08,12400000,12408000,AT3G12120,oleate desaturase involved in conversion of oleic acid to linoleic acid,fatty acid desaturation
+BnaC03gLPCAT1,LPCAT1,C03,5620000,5635000,AT1G12640,lysophosphatidylcholine acyltransferase involved in acyl editing and lipid remodeling,lipid remodeling
+BnaC03gLPP3,LPP3,C03,5800000,5810000,AT5G03080,lipid phosphate phosphatase associated with phospholipid metabolism,phospholipid metabolism
+BnaA08gTT8,TT8,A08,12100000,12120000,AT4G09820,transcription factor involved in flavonoid and seed coat pigmentation,seed coat color
